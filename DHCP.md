@@ -8,6 +8,13 @@
 7. Address: `10.0.5.3/24`
 8. Gateway `10.0.5.2`
 9. DNS: `10.0.5.5`
-10: Domain: `group1.local`
+10. Domain: `group1.local`
+11. Double check that "automatically connect" is checked
+12. Select "okay"
+13. Select "back"
+14. Set system hostname: `dhcp01-group1`
+17. Select "ok" then "quit"
+18. `systemctl restart network` 
+19. Type `exit` to reload host
 
 ## Launching DHCP 
