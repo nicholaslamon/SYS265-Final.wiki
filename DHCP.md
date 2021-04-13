@@ -17,3 +17,4 @@
 16. Type `exit` to reload host
 
 ## Launching DHCP 
+Switch over to mgmt01
