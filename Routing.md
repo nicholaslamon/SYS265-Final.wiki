@@ -23,3 +23,7 @@ LAN:
 3. DO NOT configure DHCP.
 4. LAN IP address: 10.0.5.2.
 5. Select "no" on everything else.
+
+> WAN -> em0    -> 10.0.17.10/24
+>
+> LAN -> em1    -> 10.0.5.2/24
