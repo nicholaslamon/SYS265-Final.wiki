@@ -1,4 +1,4 @@
-# Assigning Interfaces
+## Assigning Interfaces
 1. Within vSphere, set Network adapter 1 to the WAN and Network adapter 2 to the LAN
 2. Start the firewall 
 3. Select option `1` in the pfsense menu
@@ -7,7 +7,7 @@
 >
 > LAN -> em1
 
-# Setting interface IP address
+## Setting interface IP address
 
 WAN:
 1. Select option `2` in the pfsense menu
