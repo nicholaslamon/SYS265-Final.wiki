@@ -15,6 +15,8 @@
 14. Select "ok" then "quit"
 15. `systemctl restart network` 
 16. Type `exit` to reload host
+17. Edit /etc/resolve.conf
+18. Change domain to group1.local and nameserves to `10.0.5.5` and `10.0.5.6`
 
 ## Launching DHCP 
 Switch over to mgmt01
