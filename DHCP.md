@@ -20,5 +20,6 @@
 
 ## Launching DHCP 
 Switch over to mgmt01
+
 Add the DHCP server to all servers
 
