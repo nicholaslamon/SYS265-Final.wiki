@@ -9,3 +9,5 @@
 8. Gateway `10.0.5.2`
 9. DNS: `10.0.5.5`
 10: Domain: `group1.local`
+
+## Launching DHCP 
