@@ -1,6 +1,6 @@
 ## Configuring Network Settings
 1. Open the DHCP VM
-2. Login with Root user and default password (the champain21 one)
+2. Login with Root user and default password (ch@mpl@1n!21)
 3. Run `nmtui`
 4. Select `edit connection`
 5. Select `ens192` 
