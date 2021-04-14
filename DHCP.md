@@ -18,6 +18,23 @@
 17. Edit /etc/resolve.conf
 18. Change domain to group1.local and nameserves to `10.0.5.5` and `10.0.5.6`
 
+## Domain Join
+Download dependencies
+`sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+Join machine to the domain
+`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+
+verify with realm list
+`realm list`
+
+Add domain admin to sudoers:
+`vi /etc/sudoers`
+
+Add this line to very bottom:
+`%group1.local\\Domain\ Admins ALL=(ALL) ALL `
+
+
 ## Install/Configure DHCP 
 `yum install dhcp`
 
