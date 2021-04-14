@@ -1,5 +1,5 @@
 # Welcome to the SYS265-Final wiki!
-## Brought to you by Nicholas Lamon, Blaise Notter, Nicholas Rubera, and Faisal Alghamdi.
+### Brought to you by Nicholas Lamon, Blaise Notter, Nicholas Rubera, and Faisal Alghamdi.
 ***
 
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
