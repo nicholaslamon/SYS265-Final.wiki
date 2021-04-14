@@ -5,7 +5,7 @@
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
 
 1. [Redundant AD infrastructure ](https://github.com/nicholaslamon/SYS265-Final/wiki/Redundant-AD-DS)
-2. [Redundant DHCP infrastructure](https://github.com/nicholaslamon/SYS2Redundant DHCP infrastructure65-Final/wiki/DHCP)
+2. [Redundant DHCP infrastructure](https://github.com/nicholaslamon/SYS265-Final/wiki/DHCP)
 3. An Ansible controller system
 4. A blank machine to deploy to using Ansible
 5. AD infrastructure
