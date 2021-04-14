@@ -34,7 +34,7 @@ Add the subnet:
 >subnet 10.0.5.0 netmask 255.255.255.0 {
 
 Add range:
->  range 10.0.5.50 10.0.5.100:
+>  range 10.0.5.50 10.0.5.100;
 
 Add DNS:
 >  option domain-name-servers 10.0.5.5, 10.0.5.6;
