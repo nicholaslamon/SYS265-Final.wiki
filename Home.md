@@ -2,6 +2,14 @@
 ### Brought to you by Nicholas Lamon, Blaise Notter, Nicholas Rubera, and Faisal Alghamdi.
 ***
 
+| Requirement  | Description | Test|
+| ------------- | ------------- | ------------- |
+| 1  | Content Cell  | Content Cell  |
+| 2  | Content Cell  | Content Cell  |
+| 3  | Content Cell  | Content Cell  |
+| 4  | Content Cell  | Content Cell  |
+
+
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
 
 1. [Redundant AD infrastructure ](https://github.com/nicholaslamon/SYS265-Final/wiki/Redundant-AD-DS)
