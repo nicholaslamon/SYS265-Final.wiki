@@ -40,7 +40,8 @@ Add DNS:
 >  option domain-name-servers 10.0.5.5, 10.0.5.6;
 
 Add Default Gateway:
->  option routers 10.0.5.2
+>  option routers 10.0.5.2;
+>
 >}
 
 ![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/dhcp_config.png)
