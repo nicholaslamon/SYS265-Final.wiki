@@ -19,7 +19,4 @@
 18. Change domain to group1.local and nameserves to `10.0.5.5` and `10.0.5.6`
 
 ## Launching DHCP 
-Switch over to mgmt01
-
-Add the DHCP server to all servers
 
