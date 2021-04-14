@@ -43,3 +43,4 @@ Add Default Gateway:
 >  option routers 10.0.5.2
 >}
 
+![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/dhcp_config.png)
