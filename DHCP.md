@@ -18,5 +18,28 @@
 17. Edit /etc/resolve.conf
 18. Change domain to group1.local and nameserves to `10.0.5.5` and `10.0.5.6`
 
-## Launching DHCP 
+## Install/Configure DHCP 
+`yum install dhcp`
+
+Now edit the config file
+
+`vi /etc/dhcp/dhcpd.conf`
+
+Add lease time:
+> default-lease-time 600;
+>
+> max-lease-time 7200;
+
+Add the subnet:
+>subnet 10.0.5.0 netmask 255.255.255.0 {
+
+Add range:
+>  range 10.0.5.50 10.0.5.100:
+
+Add DNS:
+>  option domain-name-servers 10.0.5.5, 10.0.5.6;
+
+Add Default Gateway:
+>  option routers 10.0.5.2
+>}
 
