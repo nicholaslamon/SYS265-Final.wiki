@@ -1,1 +1,18 @@
-Welcome to the SYS265-Final wiki!
+# Welcome to the SYS265-Final wiki!
+
+This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
+
+1. Redundant AD infrastructure
+2. Redundant DHCP infrastructure
+3. An Ansible controller system
+4. A blank machine to deploy to using Ansible
+5. AD infrastructure
+6. Group Sudo user (one user who can sudo into all linux machines)
+7. Install/Use Docker
+8. Domain Group Policy Wallpaper
+9. Group Policy to allow RDP between WKS1 and WKS2
+10. DFS Shares
+11. Migrate home directories to DFS Shares
+12. Ansible APT & YUM install
+13. Ansible Useradd on Linux
+14. Ansible Useradd on Windows
