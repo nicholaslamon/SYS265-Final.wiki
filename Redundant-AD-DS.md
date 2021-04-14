@@ -18,6 +18,7 @@ After setting up the AD server, we need to add the second AD server to MGMT01 an
 Once that is done, we move to setting the new AD server as a Domain Controller (check the flag at the top of the Server Manager).
 
 In that wizard, we add it to an existing domain with our domain admin credentials, and set up the Domain Services Restore Mode password:
+
 ![setting up ad02](https://user-images.githubusercontent.com/70776282/114636852-0225ef00-9c96-11eb-9d7b-871e8a1b54e4.png)
 
 Clicking next through most of the boxes, except to say that we are replicating AD DS records from the original AD DS server.
