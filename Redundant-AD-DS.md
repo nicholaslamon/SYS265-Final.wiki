@@ -23,3 +23,4 @@ In that wizard, we add it to an existing domain with our domain admin credential
 Clicking next through most of the boxes, except to say that we are replicating AD DS records from the original AD DS server.
 
 If you see this window, you're done!
+![ad02 done](https://user-images.githubusercontent.com/70776282/114637046-706ab180-9c96-11eb-929f-e49df2a719e3.png)
