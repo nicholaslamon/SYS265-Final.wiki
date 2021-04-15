@@ -61,4 +61,4 @@ Add Default Gateway:
 >
 >}
 
-![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/dhcp_config.png)
+![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/dhcp.PNG)
