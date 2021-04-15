@@ -5,9 +5,6 @@
 | Requirement  | Description | Test|
 | ------------- | ------------- | ------------- |
 | 1  | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | r |
-| 2  | Content Cell  | Content Cell  |
-| 3  | Content Cell  | Content Cell  |
-| 4  | Content Cell  | Content Cell  |
 
 
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
