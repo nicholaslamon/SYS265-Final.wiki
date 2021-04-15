@@ -1,8 +1,8 @@
 # Welcome to the SYS265-Final wiki!
 ### Brought to you by Nicholas Lamon, Blaise Notter, Nicholas Rubera, and Faisal Alghamdi.
 ***
-
-| Requirement  | Description | Test|
+*Requirements hyperlink to documentation. Tests link to the videos
+| Requirement | Description | Test|
 | ------------- | ------------- | ------------- |
 | [1.](https://github.com/nicholaslamon/SYS265-Final/wiki/Redundant-AD-DS)  | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | WS1+WS2, MGMT1 |
 
