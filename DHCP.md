@@ -5,9 +5,9 @@
 4. Select `edit connection`
 5. Select `ens192` 
 6. Change Ipv4 from `automatic` to `manual`
-7. Address: `10.0.5.3/24`
-8. Gateway `10.0.5.2`
-9. DNS: `10.0.5.5`
+7. Address: `172.16.1.10/24`
+8. Gateway `172.16.1.2`
+9. DNS: `172.16.1.12, 172.16.1.13`
 10. Domain: `group1.local`
 11. Select "okay"
 12. Select "back"
@@ -16,7 +16,7 @@
 15. `systemctl restart network` 
 16. Type `exit` to reload host
 17. Edit /etc/resolve.conf
-18. Change domain to group1.local and nameserves to `10.0.5.5` and `10.0.5.6`
+18. Change domain to group1.local and nameserves to `172.16.1.12` and `172.16.1.13`
 
 ## Domain Join
 Download dependencies
@@ -48,16 +48,16 @@ Add lease time:
 > max-lease-time 7200;
 
 Add the subnet:
->subnet 10.0.5.0 netmask 255.255.255.0 {
+>subnet 172.16.1.0 netmask 255.255.255.0 {
 
 Add range:
->  range 10.0.5.50 10.0.5.100;
+>  range 172.16.1.100 172.16.1.150;
 
 Add DNS:
->  option domain-name-servers 10.0.5.5, 10.0.5.6;
+>  option domain-name-servers 172.16.1.12, 172.16.1.13;
 
 Add Default Gateway:
->  option routers 10.0.5.2;
+>  option routers 172.16.1.2;
 >
 >}
 
