@@ -21,9 +21,9 @@ LAN:
 1. Select option `2` in the pfsense menu
 2. Select the LAN interface
 3. DO NOT configure DHCP.
-4. LAN IP address: 10.0.5.2.
+4. LAN IP address:  172.16.1.2.
 5. Select "no" on everything else.
 
 > WAN -> em0    -> 10.0.17.10/24
 >
-> LAN -> em1    -> 10.0.5.2/24
+> LAN -> em1    ->  172.16.1.2/24
