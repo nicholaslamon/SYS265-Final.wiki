@@ -62,3 +62,6 @@ Add Default Gateway:
 >}
 
 ![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/dhcp.PNG)
+
+## Redundant DHCP
+Set up the second server exactly the way you did before, but substituting the host name for `dhcp02-group1` and the address to `172.16.1.11/24`
