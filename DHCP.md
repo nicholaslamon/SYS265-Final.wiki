@@ -16,7 +16,7 @@
 15. `systemctl restart network` 
 16. Type `exit` to reload host
 17. Edit /etc/resolve.conf
-18. Change domain to group1.local and nameserves to `172.16.1.12` and `172.16.1.13`
+18. Change domain to group1.local and nameserves to `172.16.1.12` and `172.16.1.13` (this might already be done)
 
 ## Domain Join
 Download dependencies
