@@ -23,7 +23,7 @@ Download dependencies
 `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
 
 Join machine to the domain
-`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+`realm join --user=Project1@group1.local group1.local`
 
 verify with realm list
 `realm list`
