@@ -5,7 +5,7 @@
 | Requirement | Description | Test|
 | ------------- | ------------- | ------------- |
 | [1.](https://github.com/nicholaslamon/SYS265-Final/wiki/Redundant-AD-DS)  | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | [WS1 + WS2 + MGMT1](https://youtu.be/Hft5wIhNAv4?t=2), [Manage AD](https://youtu.be/Hft5wIhNAv4?t=91) |
-|[2.] | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.| Wks01 |
+|[2.] | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.| WS1 |
 
 
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
