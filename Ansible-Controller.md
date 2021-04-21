@@ -1,4 +1,5 @@
 # Have MGMT02 configured and ready to go!
+
 ## Prep work:
 ### Install ansible on MGMT02
 `sudo apt install ansible sshpass python3-paramiko`
@@ -10,7 +11,7 @@
 1. add a user account named `deployer` on both MGMT02 and Util that has the same password
 2. `deployer` should be sudo
 3. Next add the following file to /etc/sudoers.d/Group1 (on both machines):
-
+![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/group1.png)
 
 ### Creating the RSA Keypair
 ON MGTM02:
@@ -30,3 +31,49 @@ Next copy the public key to util:
 You should be good to go for passwordless login!
 
 
+## Using Ansible
+Create the ansible directory
+
+`mkdir -p ansible/roles`
+
+`cd /home/delopyer/ansible/`
+
+
+Create the inventory.txt file and add util to it:
+
+`touch inventory.txt`
+
+`echo util1-group1 >> inventory.txt`
+
+Test connectivity:
+
+`ansible all -m ping -i inventory.txt`
+
+*Note: This should print green. If it doesn't try rerunning it. 
+
+### Deploying scripts! 
+Now you're ready to start deploying scripts across your ansible network. You can find those here, https://galaxy.ansible.com/
+
+This is a pretty straightforward task. First you download a module with ansible-galaxy. Then create the yml file. Then finish it by tagging hosts in inventory.txt and running the script with ansible-playbook.
+
+For this project, nignx was deployed on util1-group1
+
+`cd /home/user/ansible`
+
+`ansible-galaxy install suzuki-shunsuke.nginx_centos -p roles/`
+
+`sudo nano roles/nginx.yml`
+
+![playbook](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/nginx_playbook.png)
+
+
+Navigate back to /home/deployer/ansible and edit the inventory to add `[nginx]` above util1-group1
+
+Then run the playbook!
+
+![playbook](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/playbook.png)
+
+### Verifying Nginx install
+Go back to util1-group1 and check the nginx version
+
+![version](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/nginx.png)
