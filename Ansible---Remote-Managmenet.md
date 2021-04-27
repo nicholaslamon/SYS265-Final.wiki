@@ -1,11 +1,19 @@
 # Remote yum install via Ansible
 The process for this is straightforward. 
 
-Simply create a playbook yml file like you would for any module except instead of using `roles` in the yml, you would use `yum`
+Simply create a playbook yml file like you would for any module except instead of using `roles` in the yml, you would use `yum`. And make sure to become root or the command will not be able to execute.
 
 For this example, tree was installed on `util1-group1`:
 
-![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/tree.png)
+```
+- hosts: tree
+  become: true
+  tasks: 
+    - name: install tree
+      yum:
+         name: tree
+```
+
 
 Next update `inventory.txt` to add the new host.
 
