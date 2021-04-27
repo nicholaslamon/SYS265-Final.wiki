@@ -16,3 +16,5 @@
 8. Go back to original GPO menu and right click your domain name and click "Link existing GPO:"
 9. Select the object you made
 10. Apply these changes and wait a few minutes for them to update. You should now have your GPO wallpaper!
+
+# Workstation RDP
