@@ -1,4 +1,4 @@
-## Configuring the AD server is as normal.
+## Configuring the AD Server
 
 The AD Server is in Windows Server Core meaning no easy-to-use GUI but rather commandline. The following steps are used to configure it:
 
@@ -11,9 +11,9 @@ The AD Server is in Windows Server Core meaning no easy-to-use GUI but rather co
 
 5. Add the DNS role to AD01 and then configure our lookup zones (both forward and reverse). Then create a Domain Admin and maybe a few users.
 
+## After AD01 is Configured
 
-
-
+Once all of that is done, we can start adding machines to the domain and build up our infrastructure. Adding workstations to the domain and then creating AD records for them, setting up and configuring DHCP, Redundant AD DS, Ansible, and Docker, among other things. The network map looks like the following image:
 
 ## Setting up Redundant AD DS
 
