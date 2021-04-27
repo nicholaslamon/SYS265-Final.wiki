@@ -21,5 +21,7 @@ Then very install on the remote CentOs machine:
 # Remote apt install via Ansible
 
 # Linux Local User add via Ansible
+Create a playbook named `linuxuser.yml` in /ansible/roles
+
 
 # Domain User add via Ansible
