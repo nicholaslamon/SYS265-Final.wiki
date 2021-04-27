@@ -1,5 +1,5 @@
 # Have MGMT02 configured and ready to go!
-Netplan used:
+Netplan:
 ```
 network:
   version: 2
