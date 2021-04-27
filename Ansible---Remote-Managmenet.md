@@ -55,6 +55,7 @@ Then run the playbook:
 ![run](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/palybook_luser_runPNG.PNG)
 
 And verify:
+
 ![good to go](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/sucess_luser.png)
 
 # Domain User add via Ansible
