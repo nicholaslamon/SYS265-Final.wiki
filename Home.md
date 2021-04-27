@@ -14,10 +14,10 @@
 | [8.] | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another | ------------- |
 | [9.] | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | ------------- |
 | [10.] | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | ------------- |
-| [11.] | Use Ansible to install an apt-package.| ------------- |
-| [12.] | Use Ansible to install a yum package.| ------------- |
-| [13.] | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | ------------- |
-| [14.] | Use Ansible to add a new Windows domain user | ------------- |
+| [11.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#remote-apt-install-via-ansible) | Use Ansible to install an apt-package.| ------------- |
+| [12.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#remote-yum-install-via-ansible) | Use Ansible to install a yum package.| ------------- |
+| [13.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#linux-local-user-add-via-ansible) | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | ------------- |
+| [14.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#domain-user-add-via-ansible) | Use Ansible to add a new Windows domain user | ------------- |
 
 This is the final for our SysAdmin & Net Services II class. We were assigned an unconfigured "medium" sized enterprise network (13 machines) and were tasked with setting up the following:
 
