@@ -7,7 +7,7 @@
 5. Set up DNS and add a Domain User/Admin with AD DS
 
 
-***
+
 
 
 ## Setting up Redundant AD DS
