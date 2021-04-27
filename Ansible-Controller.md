@@ -22,7 +22,7 @@ Then run this command as USER! **Do NOT run it as root or sudo**
 
 `ssh-keygen -t rsa -C "deployer"`
 
-Press enter for the first prompt and enter your password for the second one.
+Press enter for the first and second prompt 
 
 Next copy the public key to util:
 
