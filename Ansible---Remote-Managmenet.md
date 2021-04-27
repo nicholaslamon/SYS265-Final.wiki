@@ -19,6 +19,21 @@ Then very install on the remote CentOs machine:
 
 
 # Remote apt install via Ansible
+Update `inventory.txt.` to include a new host named: `apache`. Assign it to the machine `docker-group1`.
+
+Create a palybook that uses `apt` as shown below:
+```
+- hosts: apache
+  become: true
+  tasks:
+    - name: Install apache httpd
+      apt:
+        name: apache2
+```
+Then run the playbook:
+![](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/deploy_httpd.png)
+
+
 
 # Linux Local User add via Ansible
 **For user add, ssh into mgmt02 from a windows GUI. Copy/Paste is required here**
