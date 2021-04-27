@@ -59,3 +59,20 @@ And verify:
 ![good to go](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/sucess_luser.png)
 
 # Domain User add via Ansible
+**Before beginning, ad01 must have sshd running and fully working**
+
+Add windows host and variables to `inventory.txt`:
+
+![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/windows_in_inventory.png)
+
+Create domain.yml file like this:
+
+![Text](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/domain_playbook.png)
+
+Running the playbook works a little bit differently. You have to make sure it's executed as the domain admin:
+
+![](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/NickLamon.png)
+
+Now verify:
+
+![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/nick_in_ad.png)
