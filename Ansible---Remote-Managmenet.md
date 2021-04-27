@@ -21,7 +21,7 @@ Then very install on the remote CentOs machine:
 # Remote apt install via Ansible
 
 # Linux Local User add via Ansible
-Update `inventory.txt` to add the new host: `l_user'
+Update `inventory.txt` to add the new host: `l_user`
 
 Assign it to `util1-group1`
 
