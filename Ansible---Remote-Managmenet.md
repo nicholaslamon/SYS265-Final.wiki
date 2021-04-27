@@ -1,4 +1,4 @@
-## Remote yum install via Ansible
+# Remote yum install via Ansible
 The process for this is straightforward. 
 
 Simply create a playbook yml file like you would for any module except instead of using `roles` in the yml, you would use `yum`
@@ -17,3 +17,9 @@ Then very install on the remote CentOs machine:
 
 ![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/install.png)
 
+
+# Remote apt install via Ansible
+
+# Linux Local User add via Ansible
+
+# Domain User add via Ansible
