@@ -21,13 +21,31 @@ Then very install on the remote CentOs machine:
 # Remote apt install via Ansible
 
 # Linux Local User add via Ansible
+**For user add, ssh into mgmt02 from a windows GUI. Copy/Paste is required here**
+
 Update `inventory.txt` to add the new host: `l_user`
 
 Assign it to `util1-group1`
+
+In order for a password to be assigned via ansible, it has to be encrypted. 
+
+You can do this with the command: `mkpasswd`
+
+Installation:
+
+`sudo apt-get install -y whois` 
+
+Then run the command:
+
+`mkpasswd --method=sha-512`
+
+Enter `Project1` in the password field. The copy the generated hash value.
 
 Create a playbook named `linuxuser.yml` in /ansible/roles
 
 Fill it like this:
 
+
+Pasting the hash value created earlier in the password field
 
 # Domain User add via Ansible
