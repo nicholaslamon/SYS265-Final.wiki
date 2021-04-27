@@ -6,9 +6,10 @@ The AD Server is in Windows Server Core meaning no easy-to-use GUI but rather co
 ![sconfig for AD](https://user-images.githubusercontent.com/70776282/116321783-bf314480-a788-11eb-984b-bee34c587a82.png)
 2. Use powershell on the Core Server to install AD DS and set up a domain:
  `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` & `Install-ADDSForest -DomainName group1.local`
-4. Add the server on MGMT01 and install management tools.
+4. Add the server on MGMT01 and install management tools via the "Add Roles & Features" menu.
+![adding ad01](https://user-images.githubusercontent.com/70776282/116321991-251dcc00-a789-11eb-9d40-bdc79f6395f7.png)
 
-5. Set up DNS and add a Domain User/Admin with AD DS
+5. Add the DNS role to AD01 and then configure our lookup zones (both forward and reverse). Then create a Domain Admin and maybe a few users.
 
 
 
