@@ -17,4 +17,7 @@
 9. Select the object you made
 10. Apply these changes and wait a few minutes for them to update. You should now have your GPO wallpaper!
 
+![image](https://user-images.githubusercontent.com/70775749/116327908-c3179380-a795-11eb-98d1-f66c2b254882.png)
+
+
 # Workstation RDP
