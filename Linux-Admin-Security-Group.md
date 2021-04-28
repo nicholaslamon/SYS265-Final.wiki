@@ -11,3 +11,9 @@ Once that group is created, add whatever users you want to it.
 And now the tricky part. Open a Linux machine, elevate to root and edit the Sudoers file via `vi /etc/sudoers`.
 Add the following line of text to the bottom of that file, but change domain name & group name to whatever you have/used.
 
+![Linux Sudoers](https://user-images.githubusercontent.com/70776282/116486217-130c5e00-a85b-11eb-8865-772a1a03cfdf.png)
+
+And you're done!
+
+Test it out!
+
