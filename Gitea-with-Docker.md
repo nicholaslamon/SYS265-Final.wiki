@@ -17,4 +17,58 @@ Once all of those have been ran, you can run `sudo systemctl status docker` to m
 
 Start by creating a directory for Gitea via `mkdir gitea` and then navigating to that directory via `cd gitea`.
 
-Next, create a yml file
+_Pro tip: ssh into the docker machine from a windows machine so that you can copy paste text into powershell._
+
+Create a yml file with `nano docker-compose.yml` and paste in the following text:
+
+`version: "3"
+
+networks:
+  gitea:
+    external: false
+
+services:
+  server:
+    image: gitea/gitea:1.14.1
+    container_name: gitea
+    environment:
+      - USER_UID=1000
+      - USER_GID=1000
+      - GITEA__database__DB_TYPE=mysql
+      - GITEA__database__HOST=db:3306
+      - GITEA__database__NAME=gitea
+      - GITEA__database__USER=gitea
+      - GITEA__database__PASSWD=gitea
+    restart: always
+    networks:
+      - gitea
+    volumes:
+      - ./gitea:/data
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+     ports:
+       - "3000:3000"
+       - "222:22"
+     depends_on:
+       - db
+ 
+   db:
+     image: mysql:5.7
+     restart: always
+     environment:
+       - MYSQL_ROOT_PASSWORD=gitea
+       - MYSQL_USER=gitea
+       - MYSQL_PASSWORD=gitea
+       - MYSQL_DATABASE=gitea
+     networks:
+       - gitea
+     volumes:
+       - ./mysql:/var/lib/mysql`
+
+And then run `docker-compose up -d` and then `docker-compose ps` to make sure the process is running.
+
+_Pro tip: Add a firewall rule to allow port 3000/tcp._
+
+Once online, you can bring it down via `docker-compose down` if need be.
+
+Gitea is accessed through a web GUI through the IP of the Docker Server and the port. For example, ours was `172.16.1.5:3000`.
