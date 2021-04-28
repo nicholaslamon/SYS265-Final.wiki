@@ -25,4 +25,4 @@ This is the final for our SysAdmin & Net Services II class. We were assigned an 
 
 
 # Network Topology:
-![SYS 265 - Final Network Map](https://user-images.githubusercontent.com/59936853/116482712-b0639400-a853-11eb-930e-67c774c8ff14.png))
+![SYS 265 - Final Network Map](https://user-images.githubusercontent.com/59936853/116482712-b0639400-a853-11eb-930e-67c774c8ff14.png)
