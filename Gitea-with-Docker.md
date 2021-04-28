@@ -12,3 +12,7 @@ The Docker installation isn't awful but has some lengthy commands. Input the fol
 8. `sudo apt install docker-compose`
 
 Once all of those have been ran, you can run `sudo systemctl status docker` to make sure the docker daemon is running, and if it is online, you're good to move on to installing Gitea! (If it isn't, just run `sudo systemctl start docker`)
+
+## Installing Gitea via Docker
+
+Start by creating a directory for Gitea via `mkdir gitea` and then navigating to that directory via `cd gitea`.
