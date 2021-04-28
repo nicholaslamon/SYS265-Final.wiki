@@ -17,7 +17,7 @@ Once all of those have been ran, you can run `sudo systemctl status docker` to m
 
 Start by creating a directory for Gitea via `mkdir gitea` and then navigating to that directory via `cd gitea`.
 
-_Pro tip: ssh into the docker machine from a windows machine so that you can copy paste text into powershell._
+**_Pro tip: ssh into the docker machine from a windows machine so that you can copy paste text into powershell._**
 
 Create a yml file with `nano docker-compose.yml` and paste in the following text:
 
@@ -67,7 +67,7 @@ services:
 
 And then run `docker-compose up -d` and then `docker-compose ps` to make sure the process is running.
 
-_Pro tip: Add a firewall rule to allow port 3000/tcp._
+**_Pro tip: Add a firewall rule to allow port 3000/tcp._**
 
 Once online, you can bring it down via `docker-compose down` if need be.
 
