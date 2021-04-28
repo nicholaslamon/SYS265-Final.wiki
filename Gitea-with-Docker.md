@@ -21,7 +21,8 @@ Start by creating a directory for Gitea via `mkdir gitea` and then navigating to
 
 Create a yml file with `nano docker-compose.yml` and paste in the following text:
 
-`version: "3"
+```
+version: "3"
 
 networks:
   gitea:
@@ -64,6 +65,7 @@ services:
        - gitea
      volumes:
        - ./mysql:/var/lib/mysql`
+```
 
 And then run `docker-compose up -d` and then `docker-compose ps` to make sure the process is running.
 
