@@ -15,8 +15,7 @@ The AD Server is in Windows Server Core meaning no easy-to-use GUI but rather co
 
 Once all of that is done, we can start adding machines to the domain and build up our infrastructure. Adding workstations to the domain and then creating AD records for them, setting up and configuring DHCP, Redundant AD DS, Ansible, and Docker, among other things. The network map looks like the following image:
 
-![SYS 265 - Final Network Map](https://user-images.githubusercontent.com/70776282/116324072-62845880-a78d-11eb-9bd5-b2717d47bcd1.png)
-
+![image](https://user-images.githubusercontent.com/59936853/116482712-b0639400-a853-11eb-930e-67c774c8ff14.png)
 
 ## Setting up Redundant AD DS
 
