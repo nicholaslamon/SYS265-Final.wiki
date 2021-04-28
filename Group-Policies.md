@@ -21,3 +21,12 @@
 
 
 # Workstation RDP
+For this, create a new GPO and link it to the domain in a similar fashion to the wallpaper GPO. Add RDP permissions to allow connections. Save the GPO and enforce it on the domain by right clicking it and clicking "Enforce".
+
+![image](https://user-images.githubusercontent.com/70775749/116330532-ba29c080-a79b-11eb-898b-8d06ed7a717c.png)
+
+
+Once that is done, you will be able to RDP into the other workstation(s).
+
+![image](https://user-images.githubusercontent.com/70775749/116330620-e8a79b80-a79b-11eb-96e3-afa96bf176ef.png)
+
