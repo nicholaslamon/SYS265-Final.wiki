@@ -17,3 +17,4 @@ And you're done!
 
 Test it out!
 
+![Linux Admin Elevating to Root](https://user-images.githubusercontent.com/70776282/116486284-3cc58500-a85b-11eb-90bc-ee0a5fd7570e.png)
