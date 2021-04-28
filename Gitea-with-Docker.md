@@ -16,3 +16,5 @@ Once all of those have been ran, you can run `sudo systemctl status docker` to m
 ## Installing Gitea via Docker
 
 Start by creating a directory for Gitea via `mkdir gitea` and then navigating to that directory via `cd gitea`.
+
+Next, create a yml file
