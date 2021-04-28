@@ -5,3 +5,9 @@ To start, we need to create a group in AD. Open the AD GUI, right click and navi
 ![LinuxAdmin security group](https://user-images.githubusercontent.com/70776282/116485839-397dc980-a85a-11eb-9259-387bd42b0c3d.png)
 
 Once that group is created, add whatever users you want to it.
+
+![Linux Admin Account](https://user-images.githubusercontent.com/70776282/116485913-6d58ef00-a85a-11eb-91e6-1bd13ee9d56b.png)
+
+And now the tricky part. Open a Linux machine, elevate to root and edit the Sudoers file via `vi /etc/sudoers`.
+Add the following line of text to the bottom of that file, but change domain name & group name to whatever you have/used.
+
