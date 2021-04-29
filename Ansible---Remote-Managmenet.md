@@ -104,7 +104,7 @@ Create domain.yml file like this:
 
 ![Text](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/domain_playbook.png)
 
-Running the playbook works a little bit differently. You have to make sure it's executed as the domain admin:
+Running the [playbook](https://github.com/nicholaslamon/SYS265-Final/blob/1649099be6a1b754a7fb23ac68dfc0884f3eaae5/domain.yml) works a little bit differently. You have to make sure it's executed as the domain admin:
 
 ![](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/NickLamon.png)
 
