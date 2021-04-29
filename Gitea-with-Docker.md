@@ -19,7 +19,7 @@ Start by creating a directory for Gitea via `mkdir gitea` and then navigating to
 
 **_Pro tip: ssh into the docker machine from a windows machine so that you can copy paste text into powershell._**
 
-Create a yml file with `nano docker-compose.yml` and paste in the following text:
+Create a yml ([docker-compose.yml](https://github.com/nicholaslamon/SYS265-Final/blob/e01ece64255fb1e46957ff5a75b06c4b2a82fe76/docker-compose.yml))file with `nano docker-compose.yml` and paste in the following text:
 
 ```
 version: "3"
@@ -66,7 +66,7 @@ services:
      volumes:
        - ./mysql:/var/lib/mysql`
 ```
-[docker-compose.yml](https://github.com/nicholaslamon/SYS265-Final/blob/e01ece64255fb1e46957ff5a75b06c4b2a82fe76/docker-compose.yml)
+
 And then run `docker-compose up -d` and then `docker-compose ps` to make sure the process is running.
 
 **_Pro tip: Add a firewall rule to allow port 3000/tcp._**
