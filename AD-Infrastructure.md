@@ -17,6 +17,17 @@ Once all of that is done, we can start adding machines to the domain and build u
 
 ![image](https://user-images.githubusercontent.com/59936853/116482712-b0639400-a853-11eb-930e-67c774c8ff14.png)
 
+## Adding Workstation 1 & 2
+Once the domain controllers were setup, we were able to join both WKS01 and WKS02 to the group1.local domain.
+
+Workstation 1:
+
+![image](https://user-images.githubusercontent.com/70775749/114632327-7a87b280-9c8c-11eb-9013-a334e1f4cd11.png)
+
+Workstation 2:
+
+![image](https://user-images.githubusercontent.com/70775749/114633543-adcb4100-9c8e-11eb-876f-c9119c9e0506.png)
+
 ## Setting up Redundant AD DS
 
 After setting up the AD server, we need to add the second AD server to MGMT01 and install the following roles/features:
