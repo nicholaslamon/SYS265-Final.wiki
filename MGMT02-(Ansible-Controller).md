@@ -33,7 +33,7 @@ network:
 ### Deployer User Account
 1. add a user account named `deployer` on both MGMT02 and Util that has the same password
 2. `deployer` should be sudo
-3. Next add the following file to /etc/sudoers.d/group1 (on both machines):
+3. Next add the following [file](https://github.com/nicholaslamon/SYS265-Final/blob/92b821a4451cb0701c31569fa2fa2f9e7269351d/group1) to /etc/sudoers.d/group1 (on both machines):
 ![Example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/group1.png)
 
 ### Creating the RSA Keypair
