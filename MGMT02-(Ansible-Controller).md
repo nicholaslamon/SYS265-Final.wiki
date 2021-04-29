@@ -9,7 +9,7 @@ This command was used in order to install the realm packages. These packages are
 
 ![image](https://user-images.githubusercontent.com/70775749/115474487-88e54980-a20b-11eb-8850-15e7c38dfcc7.png)
 # Have MGMT02 configured and ready to go!
-Netplan:
+The Netplan file should look similar to [this](https://github.com/nicholaslamon/SYS265-Final/blob/8f1db6a2d56f14d046be91e2b0259972ffb49956/00-installer-config.yaml):
 ```
 network:
   version: 2
