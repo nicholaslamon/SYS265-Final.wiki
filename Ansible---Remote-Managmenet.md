@@ -37,7 +37,7 @@ Update `inventory.txt.` to include a new host named: `apache`. Assign it to the 
 docker-group1
 ```
 
-Create a palybook that uses `apt` as shown below:
+Create a [playbook](https://github.com/nicholaslamon/SYS265-Final/blob/145c7e658d0319f37109993f694841ae573fd22b/apache.yml) that uses `apt` as shown below:
 ```
 - hosts: apache
   become: true
