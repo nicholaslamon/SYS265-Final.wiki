@@ -87,6 +87,8 @@ For this project, nignx was deployed on util1-group1
 
 `sudo nano roles/nginx.yml`
 
+Now create the [yml](https://github.com/nicholaslamon/SYS265-Final/blob/5f5a58492ecd261701e4ca214109bf247ad3eea7/nginx.yml) file:
+
 ![playbook](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/nginx_playbook.png)
 
 
