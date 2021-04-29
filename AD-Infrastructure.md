@@ -43,3 +43,12 @@ Clicking next through most of the boxes, except to say that we are replicating A
 
 If you see this window, you're done!
 ![ad02 done](https://user-images.githubusercontent.com/70776282/114637046-706ab180-9c96-11eb-929f-e49df2a719e3.png)
+
+## Setting up DFS
+
+DFS or a Distributed File System is a built in Windows system that allows us to use servers as hard drives to be shared across networks, also known as "Shares." To start, configure your DFS servers via `sconfig` and domain join them, and then add them to be managed by MGMT01 (all of that should be common knowledge at this point).
+
+Once done with add, Add Roles & Features for the servers and select "File Services" and then "DFS." Install it and twiddle your thumbs while you wait.
+
+Once done, Navigate to the following location on MGMT01:
+
