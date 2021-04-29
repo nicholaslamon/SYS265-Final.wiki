@@ -8,6 +8,22 @@ This command was used in order to install the realm packages. These packages are
 `realm join --user=Administrator group1.local`
 
 ![image](https://user-images.githubusercontent.com/70775749/115474487-88e54980-a20b-11eb-8850-15e7c38dfcc7.png)
+
+# Docker netplan
+[00-instaler-config.yaml](https://github.com/nicholaslamon/SYS265-Final/blob/862c861bea1138db43150938e8c3be9d55fc152d/99-instaler-config.yaml)
+```
+network:
+  version: 2
+  ethernets:
+     ens160:
+       dhcp4: no
+       addresses:
+        - 172.16.1.16/24
+       gateway4: 172.16.1.2
+       nameservers:
+         search: [group1.local]
+         addresses: [172.16.1.12, 172.16.1.13]
+```
 # Have MGMT02 configured and ready to go!
 The Netplan file should look similar to [this](https://github.com/nicholaslamon/SYS265-Final/blob/8f1db6a2d56f14d046be91e2b0259972ffb49956/00-installer-config.yaml):
 ```
