@@ -56,4 +56,4 @@ Once done, Navigate to the following location on MGMT01:
 
 Right click and select "New Share." Select "SMB Share - Quick", click Next and select your server. Come up with a name and then click Next. The rest of the wizard doesn't really matter for basic needs, so you can just jump through it.
 
-Once everything is said and done and the dust settles, you can right click on your new share and select "Open Share" to nab the file path for all of your machines to access!$mbjA+H
+Once everything is said and done and the dust settles, you can right click on your new share and select "Open Share" to nab the file path for all of your machines to access!
