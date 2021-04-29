@@ -66,7 +66,7 @@ services:
      volumes:
        - ./mysql:/var/lib/mysql`
 ```
-
+[docker-compose.yml](https://github.com/nicholaslamon/SYS265-Final/blob/e01ece64255fb1e46957ff5a75b06c4b2a82fe76/docker-compose.yml)
 And then run `docker-compose up -d` and then `docker-compose ps` to make sure the process is running.
 
 **_Pro tip: Add a firewall rule to allow port 3000/tcp._**
