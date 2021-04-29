@@ -16,7 +16,7 @@ This is the final for our SysAdmin & Net Services II class. We were assigned an 
 | [7.](https://github.com/nicholaslamon/SYS265-Final/wiki/Gitea-with-Docker) | Install docker and a wiki/application of your choice on docker. | ------------- |
 | [8.](https://github.com/nicholaslamon/SYS265-Final/wiki/Group-Policies#workstation-rdp) | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another | ------------- |
 | [9.](https://github.com/nicholaslamon/SYS265-Final/wiki/Group-Policies#gpo-wallpaper) | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | ------------- |
-| [10.] | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | ------------- |
+| [10.](https://github.com/nicholaslamon/SYS265-Final/wiki/Group-Policies) | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | ------------- |
 | [11.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#remote-apt-install-via-ansible) | Use Ansible to install an apt-package.| [mkpasswd](https://youtu.be/dKMHPnL3kvM) |
 | [12.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#remote-yum-install-via-ansible) | Use Ansible to install a yum package.| [httpd](https://youtu.be/dKMHPnL3kvM?t=196) |
 | [13.](https://github.com/nicholaslamon/SYS265-Final/wiki/Ansible---Remote-Managmenet#linux-local-user-add-via-ansible) | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [CentOs User Add](https://youtu.be/dKMHPnL3kvM?t=255) |
