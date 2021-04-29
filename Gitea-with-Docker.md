@@ -1,3 +1,20 @@
+
+# Docker netplan
+[00-instaler-config.yaml](https://github.com/nicholaslamon/SYS265-Final/blob/862c861bea1138db43150938e8c3be9d55fc152d/99-instaler-config.yaml)
+```
+network:
+  version: 2
+  ethernets:
+     ens160:
+       dhcp4: no
+       addresses:
+        - 172.16.1.16/24
+       gateway4: 172.16.1.2
+       nameservers:
+         search: [group1.local]
+         addresses: [172.16.1.12, 172.16.1.13]
+```
+
 ## Docker Install
 
 The Docker installation isn't awful but has some lengthy commands. Input the following commands in order:
