@@ -38,7 +38,7 @@ Add this line to very bottom:
 ## Install/Configure DHCP 
 `yum install dhcp`
 
-Now edit the config file
+Now edit the config file: [dhcpd.conf](https://github.com/nicholaslamon/SYS265-Final/blob/b5ceba819b535e143156c43e2be1e3424728684e/dhcpd.conf)
 
 `vi /etc/dhcp/dhcpd.conf`
 
