@@ -78,7 +78,7 @@ Then run the command:
 
 Enter `Project1` in the password field. The copy the generated hash value.
 
-Create a [playbook named](https://github.com/nicholaslamon/SYS265-Final/blob/9c40463b116a2c704dc9fad8aa5c662fb122029a/linuxuser.yml) `linuxuser.yml` in /ansible/roles
+Create a [playbook](https://github.com/nicholaslamon/SYS265-Final/blob/9c40463b116a2c704dc9fad8aa5c662fb122029a/linuxuser.yml) named `linuxuser.yml` in /ansible/roles
 
 Fill it like this:
 ![example](https://raw.githubusercontent.com/nicholaslamon/SYS265-Final/main/linuxuser_yml.png)
