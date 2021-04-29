@@ -1,4 +1,4 @@
-# Util1 Configuration
+# Util1 Domain Join
 Join Util1 to the domain was done with a few commands.
 
 `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
