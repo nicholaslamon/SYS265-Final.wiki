@@ -30,3 +30,12 @@ Once that is done, you will be able to RDP into the other workstation(s).
 
 ![image](https://user-images.githubusercontent.com/70775749/116330620-e8a79b80-a79b-11eb-96e3-afa96bf176ef.png)
 
+# Profiles on DFS
+For this, create a new GPO and add the user config to store the user's profile to a remote location and then add the path to the DFS share to the file path location.
+
+![image](https://user-images.githubusercontent.com/70775749/116733203-cee39f80-a9b9-11eb-94a0-06317d2b6d11.png)
+
+Once that is done, whenever a user signs into either of the workstations, their roaming profile and home directory are moved to the DFS share.
+
+![image](https://user-images.githubusercontent.com/70775749/116733315-ef135e80-a9b9-11eb-9894-cf640b5cdce3.png)
+
