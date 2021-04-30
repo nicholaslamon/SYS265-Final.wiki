@@ -93,3 +93,6 @@ Once online, you can bring it down via `docker-compose down` if need be.
 Gitea is accessed through a web GUI through the IP of the Docker Server and the port. For example, ours was `172.16.1.5:3000`.
 
 ## Adding a File to Gitea
+Adding a file to Gitea is pretty simple. If your machine is Windows, [download Git Bash](https://git-scm.com/download/win). If it's Linux, use either `apt` or `yum` to install git. 
+
+If on Windows, open your start menu and type in "Git Bash" and launch it. Next, clone the
