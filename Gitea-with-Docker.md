@@ -95,4 +95,15 @@ Gitea is accessed through a web GUI through the IP of the Docker Server and the 
 ## Adding a File to Gitea
 Adding a file to Gitea is pretty simple. If your machine is Windows, [download Git Bash](https://git-scm.com/download/win). If it's Linux, use either `apt` or `yum` to install git. 
 
-If on Windows, open your start menu and type in "Git Bash" and launch it. Next, clone the
+If on Windows, open your start menu and type in "Git Bash" and launch it. Next, clone the repo with `git clone [url]` and then navigate to that new directory:
+
+![Git Bash on WKS02](https://user-images.githubusercontent.com/70776282/116730291-56c7aa80-a9b6-11eb-8af1-00570d3a024a.png)
+
+
+Once there, move your new files to that directory and use the git commands to add it to the repo:
+
+`git add [filename]`
+
+`git commit -m [message]`
+
+`git push`
